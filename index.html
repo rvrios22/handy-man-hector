@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Handyman Hector</title>
+    <meta
+      name="description"
+      content="Handyman Hector is here to serve the Coachella Valley. We clean up hoarder homes, handle tenant evicition clean ups, provide yard clean up, small demo, and more!"
+    />
+
+    <style>
+      :root {
+        --primary: #f47c20; /* Main brand color (orange from card) */
+        --dark: #1a1a1a; /* Dark text */
+        --light: #ffffff; /* Light text */
+        --accent: #2f2f2f; /* Accent background */
+        --gray: #f4f4f4; /* Section background */
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        line-height: 1.6;
+        color: var(--dark);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      header {
+        background: var(--primary);
+        color: var(--light);
+        padding: 4rem 2rem;
+        text-align: center;
+      }
+
+      header h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      header p {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+      }
+
+      .btn {
+        display: inline-block;
+        background: var(--dark);
+        color: var(--light);
+        padding: 0.75rem 1.5rem;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 5px;
+      }
+
+      .max-w {
+        max-width: 1100px;
+        margin: 0 auto;
+        width: 80%;
+      }
+
+      .section {
+        margin-bottom: 4em;
+      }
+
+      .flex {
+        display: flex;
+        justify-content: space-around;
+        width: 80%;
+        margin: 0 auto;
+      }
+
+      .section h2 {
+        text-align: center;
+        margin-bottom: 2rem;
+        font-size: 2rem;
+      }
+
+      .services {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .card {
+        background: var(--gray);
+        padding: 2rem;
+        border-radius: 8px;
+        text-align: center;
+        font-weight: bold;
+      }
+
+      .about {
+        background: var(--gray);
+        text-align: center;
+        border-radius: 8px;
+        padding: 2rem;
+      }
+
+      .contact {
+        background: var(--accent);
+        color: var(--light);
+        text-align: center;
+      }
+
+      .contact p {
+        margin: 0.5rem 0;
+      }
+
+      .contact p:last-child {
+        margin: 0;
+      }
+
+      footer {
+        background: var(--dark);
+        color: var(--light);
+        text-align: center;
+        padding: 1rem;
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 600px) {
+        header h1 {
+          font-size: 2.2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Handyman Hector</h1>
+      <p>Locally Owned • Serving the Coachella Valley</p>
+      <a href="tel:7602387982" class="btn">Call Now: 760-238-7982</a>
+    </header>
+
+    <section class="section">
+      <h2>Our Services</h2>
+      <div class="services flex">
+        <div class="card">Hoarder Homes</div>
+        <div class="card">Tenant Evictions</div>
+        <div class="card">Full Yard Clean Up</div>
+        <div class="card">Small Demo and More</div>
+      </div>
+    </section>
+
+    <section class="section max-w">
+      <div class="about">
+        <h2>We Recycle and Donate!</h2>
+        <p>Responsible disposal and eco-friendly service you can trust.</p>
+      </div>
+    </section>
+
+    <div>
+      <section class="contact">
+        <h2>Contact Us</h2>
+        <p><strong>Phone:</strong> 760-238-7982</p>
+        <p><strong>Email:</strong> handymanhector@yahoo.com</p>
+        <p><strong>Website:</strong> handymanhector.com</p>
+        <p>Follow us on Facebook & Instagram</p>
+      </section>
+      <footer>© 2026 Handyman Hector | Coachella Valley</footer>
+    </div>
+  </body>
+</html>
